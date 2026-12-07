@@ -1,0 +1,14 @@
+# Local datasets
+data/raw/
+data/processed/
+*.xls
+*.xlsx
+*.zip
+
+# Generated analyses, models, tables, and figures
+results/
+figures/
+*.RData
+*.Rhistory
+.Rproj.user/
+.DS_Store

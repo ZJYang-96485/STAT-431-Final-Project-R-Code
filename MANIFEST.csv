@@ -1,0 +1,29 @@
+component,script,prerequisites,outputs
+Dataset preparation,scripts/00_prepare_dataset.R,readxl,Creates data/processed/concrete_cleaned.csv and initial audit tables
+Figure 2(a),scripts/figures/figure2a_squared_exponential_kernel.R,Base R,figures/figure2a_squared_exponential_kernel.pdf
+Figure 2(b),scripts/figures/figure2b_gp_prior.R,Base R,figures/figure2b_gp_prior.pdf
+Figure 2(c),scripts/figures/figure2c_gp_posterior.R,Base R,figures/figure2c_gp_posterior.pdf
+Figure 2(d),scripts/figures/figure2d_prior_posterior_uncertainty.R,Base R,figures/figure2d_prior_posterior_uncertainty.pdf
+Figure 3,scripts/figures/figure3_active_learning_workflow.R,Base R,figures/figure3_active_learning_workflow.pdf
+Figure 4(a),scripts/figures/figure4a_strength_distribution.R,data/processed/concrete_cleaned.csv,figures/figure4a_strength_distribution.pdf
+Figure 4(b),scripts/figures/figure4b_zero_concentration.R,data/processed/concrete_cleaned.csv,figures/figure4b_zero_concentration.pdf
+Figure 4(c),scripts/figures/figure4c_pearson_correlation_matrix.R,data/processed/concrete_cleaned.csv,figures/figure4c_pearson_correlation_matrix.pdf
+Figure 4(d),scripts/figures/figure4d_formulation_frequency.R,data/processed/concrete_cleaned.csv,figures/figure4d_formulation_frequency.pdf
+Figure 5 experiment,scripts/analysis/figure5_ivr_analysis.R,D4 partition; DiceKriging,Figure5 RDS archive and result tables
+Figure 5(a),scripts/figures/figure5a_rmse.R,Figure5 RDS archive,figures/figure5a_rmse.pdf
+Figure 5(b),scripts/figures/figure5b_mae.R,Figure5 RDS archive,figures/figure5b_mae.pdf
+Figure 5(c),scripts/figures/figure5c_coverage.R,Figure5 RDS archive,figures/figure5c_coverage.pdf
+Figure 5(d),scripts/figures/figure5d_interval_width.R,Figure5 RDS archive,figures/figure5d_interval_width.pdf
+Figure 6 analysis,scripts/analysis/figure6_model_selection.R,D4 partition; DiceKriging,Figure6 model RDS and result tables
+Figure 6(a),scripts/figures/figure6a_model_comparison.R,Figure6 CSV outputs,figures/figure6a_model_comparison.pdf
+Figure 6(b),scripts/figures/figure6b_strength_development.R,Figure6 CSV outputs and held-out data,figures/figure6b_strength_development.pdf
+Figure 6(c),scripts/figures/figure6c_physical_descriptors.R,Figure6 CSV outputs,figures/figure6c_physical_descriptors.pdf
+Appendix D1,scripts/figures/figureD1_repeated_input_audit.R,data/processed/concrete_cleaned.csv,figures/figureD1_repeated_input_audit.pdf
+Appendix D2,scripts/figures/figureD2_repeated_input_strengths.R,data/processed/concrete_cleaned.csv,figures/figureD2_repeated_input_strengths.pdf
+Appendix D3,scripts/figures/figureD3_predictor_profile_response_multiplicity.R,data/processed/concrete_cleaned.csv,figures/figureD3_predictor_profile_response_multiplicity.pdf
+Appendix D4,scripts/figures/figureD4_formulation_grouped_partition_audit.R,data/processed/concrete_cleaned.csv,D4 partition CSVs and figures/figureD4_formulation_grouped_partition_audit.pdf
+Appendix D5,scripts/figures/figureD5_development_test_balance.R,D4 partition CSVs,figures/figureD5_development_test_balance.pdf
+Appendix D6,scripts/figures/figureD6_gp_predictive_diagnostics.R,D4 partition CSVs; DiceKriging,D6 model RDS and figures/figureD6_gp_predictive_diagnostics.pdf
+Appendix D7,scripts/figures/figureD7_gp_hyperparameter_diagnostics.R,D6 model RDS,figures/figureD7_gp_hyperparameter_diagnostics.pdf
+Appendix D8,scripts/figures/figureD8_ivr_acquisition.R,D4 partition; Figure5 archive; DiceKriging,"IVR path verification, D8 tables, figures/figureD8_ivr_acquisition.pdf"
+Appendix D9,scripts/figures/figureD9_repeated_input_sensitivity.R,D4 partition; D6 model RDS; DiceKriging,D9 tables/models and figures/figureD9_repeated_input_sensitivity.pdf
